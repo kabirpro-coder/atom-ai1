@@ -1,5 +1,5 @@
 
-const CACHE_NAME = 'atom-ai-v3';
+const CACHE_NAME = 'atom-ai-v4';
 const urlsToCache = [
   './',
   './index.html',
